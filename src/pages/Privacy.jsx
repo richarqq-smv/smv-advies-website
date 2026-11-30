@@ -11,7 +11,7 @@ import { COOKIE_SETTINGS_EVENT } from '../lib/consent'
 export default function Privacy() {
   return (
     <>
-      <Seo title="Privacyverklaring" description="Hoe SMV Advies omgaat met uw persoonsgegevens." />
+      <Seo title="Privacyverklaring" description="Privacyverklaring van SMV Advies: welke persoonsgegevens wij verwerken, waarom, hoe lang wij ze bewaren en welke rechten u heeft." />
 
       <PageHero eyebrow="Juridisch" title="Privacyverklaring" />
 

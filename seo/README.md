@@ -66,14 +66,15 @@ uitvoering, geen energiecontracten).
 
 ## Openstaande acties voor Richard
 
-Stand 26 oktober 2026. De wekelijkse check werkt deze lijst bij en haalt een punt pas weg als
+Stand 30 november 2026. De wekelijkse check werkt deze lijst bij en haalt een punt pas weg als
 Search Console laat zien dat het gelukt is.
 
-| Actie | Waar | Stand 26-10-2026 |
+| Actie | Waar | Stand 30-11-2026 |
 | --- | --- | --- |
-| `sitemap.xml` opnieuw indienen | Search Console → Sitemaps | Gedaan: 22-10 opgehaald, 40 URL's, 0 fouten |
-| Indexering aanvragen voor `/pakketten`, `/contact`, `/werkwijze`, `/energie-indicatie` | URL-inspectie | Gelukt: alle vier geïndexeerd (22 van 40 pagina's geïndexeerd) |
-| Indexering aanvragen voor `/faq` | URL-inspectie | Open: onbekend bij Google |
-| Indexering aanvragen voor `/blog`, `/werkgebied`, `/cases` | URL-inspectie | Open: ontdekt, niet geïndexeerd |
-| Indexering aanvragen voor `/blog/warmtepomp-in-het-mkb`, `/blog/laadpalen-op-uw-bedrijfsterrein`, `/blog/verborgen-energieverspillers` | URL-inspectie | Open: onbekend bij Google |
+| `sitemap.xml` opnieuw indienen **na het mergen van de weekcheck van 30-11** (nu 42 URL's: twee blogartikelen toegevoegd) | Search Console → Sitemaps | Open. Laatst opgehaald 25-11, 40 URL's, 0 fouten |
+| Indexering aanvragen voor `/blog/mjop-en-verduurzamingsadvies-verschil` en `/blog/veelgemaakte-fouten-verduurzamen-bedrijfspand` | URL-inspectie | Open: onbekend bij Google (pas na merge en deploy) |
+| Indexering aanvragen voor `/werkgebied` en `/cases` | URL-inspectie | Open: ontdekt, niet geïndexeerd |
+| Indexering aanvragen voor `/blog/verduurzamingsmaatregelen-bedrijfspand`, `/blog/batterijopslag-voor-uw-bedrijfspand`, `/blog/eia-isde-sde-subsidies` | URL-inspectie | Open: onbekend bij Google |
+| Indexering aanvragen voor `/blog/warmtepomp-in-het-mkb`, `/blog/laadpalen-op-uw-bedrijfsterrein`, `/blog/verborgen-energieverspillers` | URL-inspectie | Open: ontdekt, niet geïndexeerd |
+| Indexering aanvragen voor `/faq` en `/blog` | URL-inspectie | Gelukt: beide geïndexeerd (30 van 40 pagina's geïndexeerd) |
 | Google Bedrijfsprofiel aanmaken | business.google.com | Nog niet gedaan (later, ivm tijd). Alle gegevens staan klaar in `bedrijfsprofiel.md` |
