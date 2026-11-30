@@ -444,7 +444,7 @@ export const BLOG_POSTS = [
       {
         type: 'p',
         parts: [
-          'Begin bij het gebruik van het gebouw. Welke ruimtes worden verwarmd, hoeveel uur per dag, en welke temperaturen zijn nodig? Zijn er ruimtes die alleen tijdens bepaalde werktijden worden gebruikt? Een bedrijfspand met kantoren vraagt iets anders dan een werkplaats, magazijn of productieomgeving. Ook kan het zijn dat niet het hele pand dezelfde verwarmingsbehoefte heeft, daarom is het belangrijk om niet alleen naar het totale vloeroppervlak te kijken.',
+          'Begin bij het gebruik van het gebouw. Welke ruimtes worden verwarmd, hoeveel uur per dag, en welke temperaturen zijn nodig? Zijn er ruimtes die alleen tijdens bepaalde werktijden worden gebruikt? Een bedrijfspand met kantoren vraagt iets anders dan een werkplaats, bedrijfshal, magazijn of productieomgeving. Ook kan het zijn dat niet het hele pand dezelfde verwarmingsbehoefte heeft, daarom is het belangrijk om niet alleen naar het totale vloeroppervlak te kijken.',
         ],
       },
       { type: 'h2', text: 'Is het gebouw geschikt?' },
@@ -1159,9 +1159,9 @@ export const BLOG_POSTS = [
     slug: 'energielabel-c-verplicht-bedrijfspand',
     category: 'Wetgeving',
     title: 'Energielabel C verplicht voor uw bedrijfspand: wat betekent dit?',
-    seoTitle: 'Energielabel C verplicht: wat betekent dit?',
+    seoTitle: 'Is energielabel C verplicht voor bedrijven?',
     seoDescription:
-      'Sinds 2023 moet een kantoorpand minimaal energielabel C hebben, anders geldt een gebruiksverbod. Voor welke panden dit geldt en welke uitzonderingen er zijn.',
+      'Energielabel C is verplicht voor kantoorpanden, niet voor elk bedrijfspand. Voor welke panden de eis geldt, welke uitzonderingen er zijn en wat er wél geldt.',
     excerpt:
       'Sinds 2023 moet een kantoorpand minimaal energielabel C hebben, anders geldt een gebruiksverbod. Dit artikel legt uit voor welke panden dit geldt en welke uitzonderingen er zijn.',
     date: '30 augustus 2026',
@@ -1195,6 +1195,15 @@ export const BLOG_POSTS = [
         type: 'p',
         parts: [
           'Heeft u meerdere kleinere kantoorunits in hetzelfde gebouw? Voor de grens van 100 vierkante meter worden die units bij elkaar opgeteld. De verplichting kan dus niet worden omzeild door een kantoor in meerdere kleine ruimtes te verdelen.',
+        ],
+      },
+      { type: 'h3', text: 'Geldt energielabel C voor alle bedrijven?' },
+      {
+        type: 'p',
+        parts: [
+          'Nee. De label C-eis geldt alleen voor gebouwen met een kantoorfunctie die aan de twee voorwaarden hierboven voldoen. Een winkel, werkplaats of bedrijfshal zonder kantoorfunctie van die omvang valt er niet onder. Dat betekent niet dat er voor die panden niets geldt: veel bedrijfspanden, van winkels tot bedrijfshallen, vallen wel onder de ',
+          { text: 'energiebesparingsplicht', to: ROUTES.blogPost('energiebesparingsplicht-voor-uw-bedrijfspand') },
+          ', zodra het energieverbruik boven een bepaalde grens komt.',
         ],
       },
       { type: 'h2', text: 'Welke uitzonderingen zijn er?' },
