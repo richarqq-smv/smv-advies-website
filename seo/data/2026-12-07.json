@@ -1,0 +1,807 @@
+{
+  "periode": {
+    "start": "2026-11-07",
+    "eind": "2026-12-04"
+  },
+  "totaal": {
+    "clicks": 2,
+    "impressions": 148,
+    "ctr": 0.013513513513513514,
+    "position": 25.02027027027027
+  },
+  "queries": [
+    {
+      "keys": [
+        "bouwkundige installatie"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 47.2
+    },
+    {
+      "keys": [
+        "energiebesparende maatregelen voor retailpanden"
+      ],
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 96.25
+    },
+    {
+      "keys": [
+        "energieklasse c"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 29
+    },
+    {
+      "keys": [
+        "energielabel bedrijven verplicht"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 22
+    },
+    {
+      "keys": [
+        "energielabel c bedrijfspand"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 96
+    },
+    {
+      "keys": [
+        "energielabel c bedrijfspand raamfolie"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 59
+    },
+    {
+      "keys": [
+        "energielabel c bedrijven"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 57.333333333333336
+    },
+    {
+      "keys": [
+        "energielabel c voor kantoren, wat houdt het in"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 39.5
+    },
+    {
+      "keys": [
+        "energielabel kantoor verplicht"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 95
+    },
+    {
+      "keys": [
+        "isolatie dak bedrijfspand"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 100
+    },
+    {
+      "keys": [
+        "netcongestie lansingerland"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 23
+    },
+    {
+      "keys": [
+        "smv"
+      ],
+      "clicks": 0,
+      "impressions": 50,
+      "ctr": 0,
+      "position": 14.04
+    },
+    {
+      "keys": [
+        "smv chambers"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "keys": [
+        "verduurzamingsadvies bedrijfsgebouw"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 26
+    },
+    {
+      "keys": [
+        "verwarmingsadvies bedrijfshal"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 21.75
+    },
+    {
+      "keys": [
+        "verwarmingsplan bedrijfspand"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 5
+    }
+  ],
+  "paginas": [
+    {
+      "keys": [
+        "https://smv-advies.nl/"
+      ],
+      "clicks": 2,
+      "impressions": 38,
+      "ctr": 0.05263157894736842,
+      "position": 11.789473684210526
+    },
+    {
+      "keys": [
+        "https://smv-advies.nl/blog"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "keys": [
+        "https://smv-advies.nl/blog/bouwkundige-beoordeling-voor-verduurzaming"
+      ],
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 41
+    },
+    {
+      "keys": [
+        "https://smv-advies.nl/blog/dakisolatie-voor-uw-bedrijfspand"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 100
+    },
+    {
+      "keys": [
+        "https://smv-advies.nl/blog/energiebesparingsplicht-voor-uw-bedrijfspand"
+      ],
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 79.1
+    },
+    {
+      "keys": [
+        "https://smv-advies.nl/blog/energielabel-c-verplicht-bedrijfspand"
+      ],
+      "clicks": 0,
+      "impressions": 19,
+      "ctr": 0,
+      "position": 52.1578947368421
+    },
+    {
+      "keys": [
+        "https://smv-advies.nl/blog/led-verlichting-snelste-stap"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 30
+    },
+    {
+      "keys": [
+        "https://smv-advies.nl/blog/netcongestie-hoeksche-waard"
+      ],
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 8.428571428571429
+    },
+    {
+      "keys": [
+        "https://smv-advies.nl/blog/verduurzamen-bedrijfspand-waar-begin-je"
+      ],
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 50.111111111111114
+    },
+    {
+      "keys": [
+        "https://smv-advies.nl/blog/warmtepomp-bedrijfspand-verstandige-keuze"
+      ],
+      "clicks": 0,
+      "impressions": 7,
+      "ctr": 0,
+      "position": 13.571428571428571
+    },
+    {
+      "keys": [
+        "https://smv-advies.nl/contact"
+      ],
+      "clicks": 0,
+      "impressions": 25,
+      "ctr": 0,
+      "position": 7.76
+    },
+    {
+      "keys": [
+        "https://smv-advies.nl/faq"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 15.25
+    },
+    {
+      "keys": [
+        "https://smv-advies.nl/klaaswaal"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "keys": [
+        "https://smv-advies.nl/oud-beijerland"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 5
+    },
+    {
+      "keys": [
+        "https://smv-advies.nl/over"
+      ],
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 4.4
+    },
+    {
+      "keys": [
+        "https://smv-advies.nl/pakketten"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 5.6
+    },
+    {
+      "keys": [
+        "https://smv-advies.nl/privacy"
+      ],
+      "clicks": 0,
+      "impressions": 26,
+      "ctr": 0,
+      "position": 6.615384615384615
+    },
+    {
+      "keys": [
+        "https://smv-advies.nl/trustpilot"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "keys": [
+        "https://smv-advies.nl/werkwijze"
+      ],
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 20.53846153846154
+    }
+  ],
+  "query_pagina": [
+    {
+      "keys": [
+        "bouwkundige installatie",
+        "https://smv-advies.nl/blog/bouwkundige-beoordeling-voor-verduurzaming"
+      ],
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 47.2
+    },
+    {
+      "keys": [
+        "energiebesparende maatregelen voor retailpanden",
+        "https://smv-advies.nl/blog/energiebesparingsplicht-voor-uw-bedrijfspand"
+      ],
+      "clicks": 0,
+      "impressions": 8,
+      "ctr": 0,
+      "position": 96.25
+    },
+    {
+      "keys": [
+        "energieklasse c",
+        "https://smv-advies.nl/blog/energielabel-c-verplicht-bedrijfspand"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 29
+    },
+    {
+      "keys": [
+        "energielabel bedrijven verplicht",
+        "https://smv-advies.nl/blog/energielabel-c-verplicht-bedrijfspand"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 22
+    },
+    {
+      "keys": [
+        "energielabel c bedrijfspand",
+        "https://smv-advies.nl/blog/energielabel-c-verplicht-bedrijfspand"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 96
+    },
+    {
+      "keys": [
+        "energielabel c bedrijfspand raamfolie",
+        "https://smv-advies.nl/blog/energielabel-c-verplicht-bedrijfspand"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 59
+    },
+    {
+      "keys": [
+        "energielabel c bedrijven",
+        "https://smv-advies.nl/blog/energielabel-c-verplicht-bedrijfspand"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 57.333333333333336
+    },
+    {
+      "keys": [
+        "energielabel c voor kantoren, wat houdt het in",
+        "https://smv-advies.nl/blog/energielabel-c-verplicht-bedrijfspand"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 39.5
+    },
+    {
+      "keys": [
+        "energielabel kantoor verplicht",
+        "https://smv-advies.nl/blog/energielabel-c-verplicht-bedrijfspand"
+      ],
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 95
+    },
+    {
+      "keys": [
+        "isolatie dak bedrijfspand",
+        "https://smv-advies.nl/blog/dakisolatie-voor-uw-bedrijfspand"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 100
+    },
+    {
+      "keys": [
+        "netcongestie lansingerland",
+        "https://smv-advies.nl/blog/netcongestie-hoeksche-waard"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 23
+    },
+    {
+      "keys": [
+        "smv",
+        "https://smv-advies.nl/"
+      ],
+      "clicks": 0,
+      "impressions": 18,
+      "ctr": 0,
+      "position": 20.333333333333332
+    },
+    {
+      "keys": [
+        "smv",
+        "https://smv-advies.nl/contact"
+      ],
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 8.625
+    },
+    {
+      "keys": [
+        "smv",
+        "https://smv-advies.nl/over"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "keys": [
+        "smv",
+        "https://smv-advies.nl/privacy"
+      ],
+      "clicks": 0,
+      "impressions": 22,
+      "ctr": 0,
+      "position": 7.181818181818182
+    },
+    {
+      "keys": [
+        "smv",
+        "https://smv-advies.nl/werkwijze"
+      ],
+      "clicks": 0,
+      "impressions": 9,
+      "ctr": 0,
+      "position": 27.444444444444443
+    },
+    {
+      "keys": [
+        "smv chambers",
+        "https://smv-advies.nl/privacy"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "keys": [
+        "verduurzamingsadvies bedrijfsgebouw",
+        "https://smv-advies.nl/blog/verduurzamen-bedrijfspand-waar-begin-je"
+      ],
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 26
+    },
+    {
+      "keys": [
+        "verwarmingsadvies bedrijfshal",
+        "https://smv-advies.nl/blog/warmtepomp-bedrijfspand-verstandige-keuze"
+      ],
+      "clicks": 0,
+      "impressions": 4,
+      "ctr": 0,
+      "position": 21.75
+    },
+    {
+      "keys": [
+        "verwarmingsplan bedrijfspand",
+        "https://smv-advies.nl/blog/verduurzamen-bedrijfspand-waar-begin-je"
+      ],
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 5
+    }
+  ],
+  "sitemaps": [
+    {
+      "path": "https://smv-advies.nl/sitemap.xml",
+      "lastSubmitted": "2026-10-22T06:15:42.893Z",
+      "isPending": false,
+      "isSitemapsIndex": false,
+      "type": "sitemap",
+      "lastDownloaded": "2026-12-06T12:42:41.631Z",
+      "warnings": "0",
+      "errors": "0",
+      "contents": [
+        {
+          "type": "web",
+          "submitted": "40",
+          "indexed": "0"
+        }
+      ]
+    }
+  ],
+  "inspectie": [
+    {
+      "url": "https://smv-advies.nl/",
+      "coverageState": "Ingediend en geïndexeerd",
+      "verdict": "PASS",
+      "lastCrawlTime": "2026-12-01T16:41:49Z"
+    },
+    {
+      "url": "https://smv-advies.nl/pakketten",
+      "coverageState": "Ingediend en geïndexeerd",
+      "verdict": "PASS",
+      "lastCrawlTime": "2026-11-15T23:51:03Z"
+    },
+    {
+      "url": "https://smv-advies.nl/energie-indicatie",
+      "coverageState": "Ingediend en geïndexeerd",
+      "verdict": "PASS",
+      "lastCrawlTime": "2026-11-14T22:30:13Z"
+    },
+    {
+      "url": "https://smv-advies.nl/over",
+      "coverageState": "Ingediend en geïndexeerd",
+      "verdict": "PASS",
+      "lastCrawlTime": "2026-11-15T17:00:43Z"
+    },
+    {
+      "url": "https://smv-advies.nl/werkwijze",
+      "coverageState": "Ingediend en geïndexeerd",
+      "verdict": "PASS",
+      "lastCrawlTime": "2026-11-16T17:30:55Z"
+    },
+    {
+      "url": "https://smv-advies.nl/werkgebied",
+      "coverageState": "Gevonden - momenteel niet geïndexeerd",
+      "verdict": "NEUTRAL",
+      "lastCrawlTime": null
+    },
+    {
+      "url": "https://smv-advies.nl/oud-beijerland",
+      "coverageState": "Ingediend en geïndexeerd",
+      "verdict": "PASS",
+      "lastCrawlTime": "2026-10-22T09:50:30Z"
+    },
+    {
+      "url": "https://smv-advies.nl/heinenoord",
+      "coverageState": "Ingediend en geïndexeerd",
+      "verdict": "PASS",
+      "lastCrawlTime": "2026-10-22T07:54:35Z"
+    },
+    {
+      "url": "https://smv-advies.nl/puttershoek",
+      "coverageState": "Ingediend en geïndexeerd",
+      "verdict": "PASS",
+      "lastCrawlTime": "2026-10-22T07:58:02Z"
+    },
+    {
+      "url": "https://smv-advies.nl/maasdam",
+      "coverageState": "Ingediend en geïndexeerd",
+      "verdict": "PASS",
+      "lastCrawlTime": "2026-10-22T10:40:15Z"
+    },
+    {
+      "url": "https://smv-advies.nl/zuid-beijerland",
+      "coverageState": "Ingediend en geïndexeerd",
+      "verdict": "PASS",
+      "lastCrawlTime": "2026-10-22T06:56:52Z"
+    },
+    {
+      "url": "https://smv-advies.nl/mijnsheerenland",
+      "coverageState": "Ingediend en geïndexeerd",
+      "verdict": "PASS",
+      "lastCrawlTime": "2026-10-22T07:39:08Z"
+    },
+    {
+      "url": "https://smv-advies.nl/s-gravendeel",
+      "coverageState": "Ingediend en geïndexeerd",
+      "verdict": "PASS",
+      "lastCrawlTime": "2026-10-22T08:45:21Z"
+    },
+    {
+      "url": "https://smv-advies.nl/klaaswaal",
+      "coverageState": "Ingediend en geïndexeerd",
+      "verdict": "PASS",
+      "lastCrawlTime": "2026-10-22T07:29:59Z"
+    },
+    {
+      "url": "https://smv-advies.nl/strijen",
+      "coverageState": "Ingediend en geïndexeerd",
+      "verdict": "PASS",
+      "lastCrawlTime": "2026-10-22T09:10:10Z"
+    },
+    {
+      "url": "https://smv-advies.nl/numansdorp",
+      "coverageState": "Ingediend en geïndexeerd",
+      "verdict": "PASS",
+      "lastCrawlTime": "2026-10-22T07:33:33Z"
+    },
+    {
+      "url": "https://smv-advies.nl/cases",
+      "coverageState": "Gevonden - momenteel niet geïndexeerd",
+      "verdict": "NEUTRAL",
+      "lastCrawlTime": null
+    },
+    {
+      "url": "https://smv-advies.nl/blog",
+      "coverageState": "Ingediend en geïndexeerd",
+      "verdict": "PASS",
+      "lastCrawlTime": "2026-11-23T05:49:28Z"
+    },
+    {
+      "url": "https://smv-advies.nl/blog/bouwkundige-beoordeling-voor-verduurzaming",
+      "coverageState": "Ingediend en geïndexeerd",
+      "verdict": "PASS",
+      "lastCrawlTime": "2026-10-15T10:37:55Z"
+    },
+    {
+      "url": "https://smv-advies.nl/blog/verduurzamingsmaatregelen-bedrijfspand",
+      "coverageState": "Ingediend en geïndexeerd",
+      "verdict": "PASS",
+      "lastCrawlTime": "2026-12-03T10:11:53Z"
+    },
+    {
+      "url": "https://smv-advies.nl/blog/warmtepomp-bedrijfspand-verstandige-keuze",
+      "coverageState": "Ingediend en geïndexeerd",
+      "verdict": "PASS",
+      "lastCrawlTime": "2026-09-30T00:31:50Z"
+    },
+    {
+      "url": "https://smv-advies.nl/blog/verduurzamen-bedrijfspand-waar-begin-je",
+      "coverageState": "Ingediend en geïndexeerd",
+      "verdict": "PASS",
+      "lastCrawlTime": "2026-09-30T00:37:10Z"
+    },
+    {
+      "url": "https://smv-advies.nl/blog/bedrijfspand-isoleren-of-installatie-eerst",
+      "coverageState": "Ingediend en geïndexeerd",
+      "verdict": "PASS",
+      "lastCrawlTime": "2026-09-30T02:22:30Z"
+    },
+    {
+      "url": "https://smv-advies.nl/blog/ventilatie-in-uw-bedrijfspand",
+      "coverageState": "Gevonden - momenteel niet geïndexeerd",
+      "verdict": "NEUTRAL",
+      "lastCrawlTime": null
+    },
+    {
+      "url": "https://smv-advies.nl/blog/energiebesparingsplicht-voor-uw-bedrijfspand",
+      "coverageState": "Ingediend en geïndexeerd",
+      "verdict": "PASS",
+      "lastCrawlTime": "2026-11-16T13:49:08Z"
+    },
+    {
+      "url": "https://smv-advies.nl/blog/batterijopslag-voor-uw-bedrijfspand",
+      "coverageState": "Gevonden - momenteel niet geïndexeerd",
+      "verdict": "NEUTRAL",
+      "lastCrawlTime": null
+    },
+    {
+      "url": "https://smv-advies.nl/blog/laadpalen-op-uw-bedrijfsterrein",
+      "coverageState": "Gevonden - momenteel niet geïndexeerd",
+      "verdict": "NEUTRAL",
+      "lastCrawlTime": null
+    },
+    {
+      "url": "https://smv-advies.nl/blog/zonnepanelen-op-uw-bedrijfspand",
+      "coverageState": "Gevonden - momenteel niet geïndexeerd",
+      "verdict": "NEUTRAL",
+      "lastCrawlTime": null
+    },
+    {
+      "url": "https://smv-advies.nl/blog/energielabel-c-verplicht-bedrijfspand",
+      "coverageState": "Ingediend en geïndexeerd",
+      "verdict": "PASS",
+      "lastCrawlTime": "2026-11-04T01:58:52Z"
+    },
+    {
+      "url": "https://smv-advies.nl/blog/netcongestie-hoeksche-waard",
+      "coverageState": "Ingediend en geïndexeerd",
+      "verdict": "PASS",
+      "lastCrawlTime": "2026-11-08T17:28:07Z"
+    },
+    {
+      "url": "https://smv-advies.nl/blog/dakisolatie-voor-uw-bedrijfspand",
+      "coverageState": "Ingediend en geïndexeerd",
+      "verdict": "PASS",
+      "lastCrawlTime": "2026-11-04T03:35:09Z"
+    },
+    {
+      "url": "https://smv-advies.nl/blog/eia-isde-sde-subsidies",
+      "coverageState": "Gevonden - momenteel niet geïndexeerd",
+      "verdict": "NEUTRAL",
+      "lastCrawlTime": null
+    },
+    {
+      "url": "https://smv-advies.nl/blog/warmtepomp-in-het-mkb",
+      "coverageState": "URL is onbekend bij Google",
+      "verdict": "NEUTRAL",
+      "lastCrawlTime": null
+    },
+    {
+      "url": "https://smv-advies.nl/blog/led-verlichting-snelste-stap",
+      "coverageState": "Ingediend en geïndexeerd",
+      "verdict": "PASS",
+      "lastCrawlTime": "2026-11-16T12:36:54Z"
+    },
+    {
+      "url": "https://smv-advies.nl/blog/verborgen-energieverspillers",
+      "coverageState": "Gevonden - momenteel niet geïndexeerd",
+      "verdict": "NEUTRAL",
+      "lastCrawlTime": null
+    },
+    {
+      "url": "https://smv-advies.nl/faq",
+      "coverageState": "Ingediend en geïndexeerd",
+      "verdict": "PASS",
+      "lastCrawlTime": "2026-11-26T16:03:41Z"
+    },
+    {
+      "url": "https://smv-advies.nl/trustpilot",
+      "coverageState": "Ingediend en geïndexeerd",
+      "verdict": "PASS",
+      "lastCrawlTime": "2026-11-09T06:59:53Z"
+    },
+    {
+      "url": "https://smv-advies.nl/contact",
+      "coverageState": "Ingediend en geïndexeerd",
+      "verdict": "PASS",
+      "lastCrawlTime": "2026-11-16T10:31:54Z"
+    },
+    {
+      "url": "https://smv-advies.nl/privacy",
+      "coverageState": "Ingediend en geïndexeerd",
+      "verdict": "PASS",
+      "lastCrawlTime": "2026-11-04T04:52:04Z"
+    },
+    {
+      "url": "https://smv-advies.nl/voorwaarden",
+      "coverageState": "Ingediend en geïndexeerd",
+      "verdict": "PASS",
+      "lastCrawlTime": "2026-11-14T22:26:56Z"
+    },
+    {
+      "url": "https://smv-advies.nl/blog/mjop-en-verduurzamingsadvies-verschil",
+      "coverageState": "URL is onbekend bij Google",
+      "verdict": "NEUTRAL",
+      "lastCrawlTime": null
+    },
+    {
+      "url": "https://smv-advies.nl/blog/veelgemaakte-fouten-verduurzamen-bedrijfspand",
+      "coverageState": "URL is onbekend bij Google",
+      "verdict": "NEUTRAL",
+      "lastCrawlTime": null
+    }
+  ],
+  "opmerking": "inspectie bevat de 40 URLs uit de sitemap op main plus de 2 blogartikelen die in deze branch (en in PR #16) aan de sitemap zijn toegevoegd"
+}

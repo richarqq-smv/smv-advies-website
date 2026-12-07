@@ -66,14 +66,16 @@ uitvoering, geen energiecontracten).
 
 ## Openstaande acties voor Richard
 
-Stand 26 oktober 2026. De wekelijkse check werkt deze lijst bij en haalt een punt pas weg als
+Stand 7 december 2026. De wekelijkse check werkt deze lijst bij en haalt een punt pas weg als
 Search Console laat zien dat het gelukt is.
 
-| Actie | Waar | Stand 26-10-2026 |
+| Actie | Waar | Stand 07-12-2026 |
 | --- | --- | --- |
-| `sitemap.xml` opnieuw indienen | Search Console → Sitemaps | Gedaan: 22-10 opgehaald, 40 URL's, 0 fouten |
-| Indexering aanvragen voor `/pakketten`, `/contact`, `/werkwijze`, `/energie-indicatie` | URL-inspectie | Gelukt: alle vier geïndexeerd (22 van 40 pagina's geïndexeerd) |
-| Indexering aanvragen voor `/faq` | URL-inspectie | Open: onbekend bij Google |
-| Indexering aanvragen voor `/blog`, `/werkgebied`, `/cases` | URL-inspectie | Open: ontdekt, niet geïndexeerd |
-| Indexering aanvragen voor `/blog/warmtepomp-in-het-mkb`, `/blog/laadpalen-op-uw-bedrijfsterrein`, `/blog/verborgen-energieverspillers` | URL-inspectie | Open: onbekend bij Google |
+| Weekcheck-PR #16 en die van 07-12 mergen; #12 t/m #15 sluiten (achterhaald door #16) | GitHub | Open: vijf weekchecks wachten, verbeteringen van november staan nog niet live |
+| `sitemap.xml` opnieuw indienen **na het mergen** (dan 42 URL's: twee blogartikelen toegevoegd) | Search Console → Sitemaps | Open. Laatst opgehaald 06-12, 40 URL's, 0 fouten |
+| Indexering aanvragen voor `/blog/mjop-en-verduurzamingsadvies-verschil` en `/blog/veelgemaakte-fouten-verduurzamen-bedrijfspand` | URL-inspectie | Open: onbekend bij Google (pas na merge en deploy) |
+| Indexering aanvragen voor `/werkgebied` en `/cases` | URL-inspectie | Open: ontdekt, niet geïndexeerd (al zes weken) |
+| Indexering aanvragen voor `/blog/warmtepomp-in-het-mkb` | URL-inspectie | Open: onbekend bij Google (was: ontdekt) |
+| Indexering aanvragen voor `/blog/batterijopslag-voor-uw-bedrijfspand`, `/blog/eia-isde-sde-subsidies`, `/blog/laadpalen-op-uw-bedrijfsterrein`, `/blog/verborgen-energieverspillers` | URL-inspectie | Open: ontdekt, niet geïndexeerd |
+| Indexering aanvragen voor `/blog/verduurzamingsmaatregelen-bedrijfspand` | URL-inspectie | Gelukt: geïndexeerd op 03-12 (31 van 40 pagina's geïndexeerd) |
 | Google Bedrijfsprofiel aanmaken | business.google.com | Nog niet gedaan (later, ivm tijd). Alle gegevens staan klaar in `bedrijfsprofiel.md` |

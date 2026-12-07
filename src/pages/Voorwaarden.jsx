@@ -9,7 +9,7 @@ import { VOORWAARDEN_CONTENT } from '../data/legalContent'
 export default function Voorwaarden() {
   return (
     <>
-      <Seo title="Algemene voorwaarden" description="De algemene voorwaarden van SMV Advies." />
+      <Seo title="Algemene voorwaarden" description="Algemene voorwaarden van SMV Advies: rol als adviesbureau, offertes, prijzen en betaling, aansprakelijkheid, klachtenregeling en beëindiging." />
 
       <PageHero eyebrow="Juridisch" title="Algemene voorwaarden" />
 

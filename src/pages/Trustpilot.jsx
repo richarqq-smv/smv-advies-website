@@ -58,7 +58,7 @@ export default function Trustpilot() {
     <>
       <Seo
         title="Recensies en beoordelingen op Trustpilot"
-        description="Lees onafhankelijke recensies en beoordelingen van SMV Advies op Trustpilot, of deel zelf uw ervaring met ons verduurzamingsadvies voor mkb-bedrijfspanden in de Hoeksche Waard."
+        description="Lees recensies van SMV Advies op Trustpilot, of deel zelf uw ervaring met ons verduurzamingsadvies voor mkb-bedrijfspanden in de Hoeksche Waard."
         structuredData={[
           getBreadcrumbSchema([{ name: 'Recensies en beoordelingen', path: ROUTES.trustpilot }]),
           getFaqSchema([{ items: FAQ_ITEMS }]),
