@@ -532,7 +532,7 @@ export const BLOG_POSTS = [
     title: 'Verduurzamen van een bedrijfspand: waar begin je als ondernemer?',
     seoTitle: 'Bedrijfspand verduurzamen: waar begin je?',
     seoDescription:
-      'Verduurzamen van een bedrijfspand: waar begin je, en is het verplicht? Een praktische aanpak in zeven stappen, van energiegebruik tot planning.',
+      'Bedrijfspand verduurzamen: waar begin je, en is het verplicht? Zeven stappen van energiegebruik tot planning, en wanneer verduurzamingsadvies helpt.',
     excerpt:
       'Verduurzamen van een bedrijfspand roept al snel de vraag op waar u moet beginnen. Een praktische aanpak in zeven stappen, van inzicht in het energiegebruik tot een realistische planning voor de komende jaren.',
     date: '13 september 2026',
@@ -651,6 +651,17 @@ export const BLOG_POSTS = [
           'De eerste stap bij het verduurzamen van een bedrijfspand is daarom niet automatisch isoleren, zonnepanelen plaatsen of een warmtepomp aanschaffen. De eerste stap is begrijpen hoe uw pand functioneert en waar de belangrijkste kansen liggen. Van daaruit kunt u bepalen welke maatregelen prioriteit hebben en welke investeringen kunnen wachten. Dat maakt verduurzamen overzichtelijker en helpt voorkomen dat u geld uitgeeft aan maatregelen die niet goed aansluiten bij uw pand. Twijfelt u specifiek over de volgorde van isoleren en installeren? Lees ook ons artikel over ',
           { text: 'isoleren of eerst de installatie aanpakken', to: ROUTES.blogPost('bedrijfspand-isoleren-of-installatie-eerst') },
           '.',
+        ],
+      },
+      { type: 'h3', text: 'Verduurzamingsadvies voor uw bedrijfsgebouw' },
+      {
+        type: 'p',
+        parts: [
+          'Wilt u deze stappen niet zelf uitzoeken? Dan kunt u verduurzamingsadvies voor uw bedrijfsgebouw laten opstellen. SMV Advies geeft onafhankelijk verduurzamingsadvies en verkoopt zelf geen installaties. Het Basis Pakket beantwoordt de vraag waar u moet beginnen, het Premium Pakket gaat een stap verder: wat moet u nu doen, wat kan wachten en waarom. Bekijk de ',
+          { text: 'pakketten', to: ROUTES.pakketten },
+          ' of lees hoe ',
+          { text: 'onze werkwijze', to: ROUTES.werkwijze },
+          ' eruitziet.',
         ],
       },
     ],
