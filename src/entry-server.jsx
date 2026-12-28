@@ -34,6 +34,11 @@ export function render(url) {
         </AuthProvider>
       </StaticRouter>,
       {
+        // Zonder deze grens zet React de inhoud van een grote pagina niet in
+        // <main>, maar in een <div hidden> onderaan, die pas met JavaScript
+        // op zijn plek komt. Crawlers zonder JavaScript zien dan een lege
+        // pagina. Hier wordt niets gestreamd, dus alles mag direct inline.
+        progressiveChunkSize: Infinity,
         onAllReady() {
           const collector = new Writable({
             write(chunk, _encoding, callback) {

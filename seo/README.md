@@ -66,14 +66,16 @@ uitvoering, geen energiecontracten).
 
 ## Openstaande acties voor Richard
 
-Stand 26 oktober 2026. De wekelijkse check werkt deze lijst bij en haalt een punt pas weg als
+Stand 28 december 2026. De wekelijkse check werkt deze lijst bij en haalt een punt pas weg als
 Search Console laat zien dat het gelukt is.
 
-| Actie | Waar | Stand 26-10-2026 |
+| Actie | Waar | Stand 28-12-2026 |
 | --- | --- | --- |
-| `sitemap.xml` opnieuw indienen | Search Console → Sitemaps | Gedaan: 22-10 opgehaald, 40 URL's, 0 fouten |
-| Indexering aanvragen voor `/pakketten`, `/contact`, `/werkwijze`, `/energie-indicatie` | URL-inspectie | Gelukt: alle vier geïndexeerd (22 van 40 pagina's geïndexeerd) |
-| Indexering aanvragen voor `/faq` | URL-inspectie | Open: onbekend bij Google |
-| Indexering aanvragen voor `/blog`, `/werkgebied`, `/cases` | URL-inspectie | Open: ontdekt, niet geïndexeerd |
-| Indexering aanvragen voor `/blog/warmtepomp-in-het-mkb`, `/blog/laadpalen-op-uw-bedrijfsterrein`, `/blog/verborgen-energieverspillers` | URL-inspectie | Open: onbekend bij Google |
+| Weekcheck-PR van 28-12 **als eerste** mergen (paginatekst direct in de HTML, sitemap) | GitHub | Open |
+| Daarna #16, #17, #18 en #19 mergen; #12 t/m #15 sluiten (vervangen door #16 en #17) | GitHub | Open: acht weekchecks wachten. Bij een conflict in `seo/README.md`: neem de nieuwste versie (28-12) |
+| `sitemap.xml` opnieuw indienen **na het mergen** (dan 42 URL's: twee blogartikelen toegevoegd) | Search Console → Sitemaps | Open. Laatst opgehaald 27-12, 40 URL's, 0 fouten |
+| Indexering aanvragen voor `/werkgebied` en `/cases` | URL-inspectie, na de deploy | Open: `/werkgebied` ontdekt, niet geïndexeerd; `/cases` teruggevallen naar onbekend |
+| Indexering aanvragen voor `/blog/mjop-en-verduurzamingsadvies-verschil` en `/blog/veelgemaakte-fouten-verduurzamen-bedrijfspand` | URL-inspectie, na de deploy | Open: onbekend bij Google |
+| Indexering aanvragen voor `/blog/ventilatie-in-uw-bedrijfspand`, `/blog/laadpalen-op-uw-bedrijfsterrein`, `/blog/verborgen-energieverspillers` | URL-inspectie, na de deploy | Open: onbekend bij Google |
+| Indexering aanvragen voor `/blog/batterijopslag-voor-uw-bedrijfspand`, `/blog/zonnepanelen-op-uw-bedrijfspand`, `/blog/eia-isde-sde-subsidies`, `/blog/warmtepomp-in-het-mkb` | URL-inspectie, na de deploy | Open: ontdekt, niet geïndexeerd |
 | Google Bedrijfsprofiel aanmaken | business.google.com | Nog niet gedaan (later, ivm tijd). Alle gegevens staan klaar in `bedrijfsprofiel.md` |
